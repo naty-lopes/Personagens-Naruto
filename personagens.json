@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "name": "Naruto Uzumaki",
+        "listImage": "https://static.wikia.nocookie.net/naruto/images/d/d6/Naruto_Part_I.png",
+        "detailImage": "https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExY2R6OGQ4Njd2azJteWdsMzVyNDR4MXd6czlzdTFxbGpyeDB4azV3byZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/U1UBTQmvOVBaisFgAm/giphy.gif"
+    },
+    {
+        "id": 2,
+        "name": "Sasuke Uchiha",
+        "listImage": "https://static.wikia.nocookie.net/naruto/images/2/21/Sasuke_Part_1.png",
+        "detailImage": "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2pvbmluYTEwdHp4YTE4YTBnMWpyempvZjVuejF4aWhvbXczcWV3NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3fNmJ20ErpkjK/giphy.gif"
+    },
+    {
+        "id": 3,
+        "name": "Sakura Haruno",
+        "listImage": "https://static.wikia.nocookie.net/naruto/images/6/64/Sakura_Part_1.png",
+        "detailImage": "https://media1.giphy.com/media/3orHABymmb3vG/giphy.gif"
+    },
+    {
+        "id": 4,
+        "name": "Kakashi Hatake",
+        "listImage": "https://static.wikia.nocookie.net/naruto/images/2/27/Kakashi_Hatake.png",
+        "detailImage": "https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmd0NHhjcDRydThtYzY5czVkemJ0d2dvdnNhMXAxaG5kZ2cxMWFrbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/vXyIMuWbGTMtO/giphy.gif"
+    },
+    {
+        "id": 5,
+        "name": "Hinata Hyūga",
+        "listImage": "https://static.wikia.nocookie.net/naruto/images/9/97/Hinata.png",
+        "detailImage": "https://media0.giphy.com/media/xTVyStcCquhOM/giphy.gif"
+    },
+    {
+        "id": 6,
+        "name": "Shikamaru Nara",
+        "listImage": "https://static.wikia.nocookie.net/naruto/images/4/44/Shikamaru_Part_I.png",
+        "detailImage": "https://media3.giphy.com/media/H48CE16pNZ6cE8fRFF/giphy.gif"
+    },
+    {
+        "id": 7,
+        "name": "Gaara",
+        "listImage": "https://static.wikia.nocookie.net/naruto/images/2/20/Gaara_in_Part_I.png",
+        "detailImage": "https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3E0N2llMXNwd2V4NXg2ZjFkc3lxdTluN3JxMHdxa2txbDJxZm1mdSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/HXe4JQGgxe3fO/giphy.gif"
+    },
+    {
+        "id": 8,
+        "name": "Itachi Uchiha",
+        "listImage": "https://static.wikia.nocookie.net/naruto/images/b/bb/Itachi.png",
+        "detailImage": "https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExMzZtcWptajBocDM5OTVyaXBteDZydnZuenI4N2h6MzFzb3BlbW5qcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CchzkJJ6UrQmQ/giphy.gif"
+    },
+    {
+        "id": 9,
+        "name": "Rock Lee",
+        "listImage": "https://static.wikia.nocookie.net/naruto/images/9/97/Rock_Lee_Part_I.png",
+        "detailImage": "https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHNxb29yajZzZWJhYXpsdDY5aTRpdTVtMmZyejN6bDlzbWUwazdoeiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/IRJ6rKh6lQW7S/giphy.gif"
+    },
+    {
+        "id": 10,
+        "name": "Tsunade",
+        "listImage": "https://static.wikia.nocookie.net/naruto/images/b/b3/Tsunade_infobox2.png",
+        "detailImage": "https://media3.giphy.com/media/xni6mbkbu9qeltllMe/giphy.gif"
+    },
+    {
+        "id": 11,
+        "name": "Minato Namikaze",
+        "listImage": "https://static.wikia.nocookie.net/naruto/images/7/71/Minato_Namikaze.png",
+        "detailImage": "https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExc3luNWQzajl0aGZxMmV4YWhxYXR0MTBnOWFobzBrdml4eHVqMGV6ciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/6ClI61nEYQ8Lu/giphy.gif"
+    },
+    {
+        "id": 12,
+        "name": "Madara Uchiha",
+        "listImage": "https://static.wikia.nocookie.net/naruto/images/f/fd/Madara.png",
+        "detailImage": "https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExemVhN2RjdDhtZndrZGZ6dzg5MHZyZnE5c3BkNmV0bDM2NnJtdW01eiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/8qXJTU5oEhQZO/giphy.gif"
+    }
+]
