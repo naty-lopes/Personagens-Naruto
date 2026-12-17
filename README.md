@@ -1,6 +1,6 @@
 # Seleção de personagens Naruto
-Projeto Vue 3 + Vite. Abra esta pasta no VS Code e execute `npm install` e `npm run dev`. Abra o endereço exibido no terminal.
+Projeto desenvolvido como atividade do curso de TI, utilizando Vue.js. A aplicação permite selecionar, visualizar e remover até dois personagens do universo Naruto, por meio de uma interface simples e interativa.
 
-Os arquivos de fundo, logo, fonte e JSON são os originais fornecidos no exercício. As imagens dos personagens são carregadas pelos endereços externos do JSON e dependem de internet e da disponibilidade dos servidores.
+Tecnologias utilizadas: Vue.js, JavaScript, HTML, CSS e JSON.
 
-A seleção preenche o primeiro espaço vazio. Quando os dois estão preenchidos, a lista é bloqueada. Cada botão Remover limpa apenas seu respectivo espaço.
+Desenvolvido por: Nathaly Sisnande.
